@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Solarcycle Sistems | Repuestos Sostenibles para Automoción</title>
+    <meta name="description" content="Solarcycle Sistems vende piezas de repuesto para todo tipo de coches fabricadas con materiales reciclados, alineadas con la Agenda 2030 y la economía circular.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f5f7f6;
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0b5f3c, #1fa86a);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: 15px auto 0;
+        }
+
+        nav {
+            background-color: #0b5f3c;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0b5f3c;
+            margin-bottom: 25px;
+            font-size: 2em;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .box {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .box h3 {
+            color: #1fa86a;
+            margin-top: 0;
+        }
+
+        .highlight {
+            background-color: #e7f5ee;
+            border-left: 6px solid #1fa86a;
+            padding: 25px;
+            border-radius: 6px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            background-color: #0b5f3c;
+            color: #eaeaea;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: #a8f0cc;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Solarcycle Sistems</h1>
+    <p>
+        Especialistas en piezas de repuesto sostenibles para automoción,
+        impulsando la economía circular y la innovación responsable.
+    </p>
+</header>
+
+<nav>
+    <a href="#empresa">Empresa</a>
+    <a href="#productos">Productos</a>
+    <a href="#sostenibilidad">Sostenibilidad</a>
+    <a href="#calidad">Calidad</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="empresa">
+    <h2>Nuestra empresa</h2>
+    <p>
+        <strong>Solarcycle Sistems S.L.</strong> es una empresa española fundada con el objetivo de
+        transformar el sector de la automoción mediante el uso de materiales reciclados y procesos
+        de fabricación responsables.
+    </p>
+    <p>
+        Operamos a nivel nacional e internacional, suministrando piezas de repuesto compatibles con
+        vehículos diésel, gasolina, híbridos y eléctricos, cumpliendo con las normativas europeas
+        de seguridad y calidad.
+    </p>
+</section>
+
+<section id="productos">
+    <h2>Catálogo de productos</h2>
+    <div class="grid">
+        <div class="box">
+            <h3>Sistemas de frenado</h3>
+            <p>
+                Discos y pastillas de freno fabricados con metales recuperados y tratados mediante
+                procesos de baja emisión de CO₂.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Componentes de motor</h3>
+            <p>
+                Alternadores, bombas y soportes reconstruidos y certificados para prolongar su vida útil.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Carrocería y chasis</h3>
+            <p>
+                Piezas estructurales y paneles elaborados con polímeros reciclados de alta resistencia.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Filtros y consumibles</h3>
+            <p>
+                Filtros de aire, aceite y habitáculo desarrollados con materiales reutilizables y biodegradables.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="sostenibilidad">
+    <h2>Compromiso ambiental y Agenda 2030</h2>
+    <div class="highlight">
+        <p>
+            Solarcycle Sistems está alineada con los principios de la <strong>Agenda 2030</strong>
+            de las Naciones Unidas, integrando la sostenibilidad en toda la cadena de valor.
+        </p>
+        <ul>
+            <li><strong>ODS 9:</strong> Innovación industrial sostenible</li>
+            <li><strong>ODS 12:</strong> Producción y consumo responsables</li>
+            <li><strong>ODS 13:</strong> Acción por el clima</li>
+        </ul>
+        <p>
+            Gracias al uso de materiales reciclados, reducimos hasta un 65% el consumo de materias primas
+            vírgenes frente a piezas convencionales.
+        </p>
+    </div>
+</section>
+
+<section id="calidad">
+    <h2>Calidad y certificaciones</h2>
+    <p>
+        Todos nuestros productos cumplen con los estándares europeos de seguridad y calidad:
+    </p>
+    <ul>
+        <li>ISO 9001 – Gestión de calidad</li>
+        <li>ISO 14001 – Gestión ambiental</li>
+        <li>Normativa europea de recambios de automoción</li>
+    </ul>
+    <p>
+        Cada pieza es sometida a controles técnicos y pruebas de resistencia antes de su comercialización.
+    </p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Empresa:</strong> Solarcycle Sistems S.L.</p>
+    <p><strong>Email:</strong> info@solarcyclesistems.com</p>
+    <p><strong>Teléfono:</strong> +34 912 345 678</p>
+    <p><strong>Sede:</strong> Parque Tecnológico Industrial, España</p>
+</section>
+
+<footer>
+    <p>© 2026 Solarcycle Sistems S.L. – Todos los derechos reservados</p>
+    <p>
+        <a href="#">Aviso legal</a> | 
+        <a href="#">Política de privacidad</a> | 
+        <a href="#">Política de sostenibilidad</a>
+    </p>
+</footer>
+
+</body>
+</html>
